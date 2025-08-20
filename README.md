@@ -57,3 +57,4 @@ If you want, I can:
 - Add Postman / cURL examples to the docs (or embed them in Swagger)
 - Expand frontend UI/UX and add usage charts
 ```
+[files.zip](https://github.com/user-attachments/files/21908006/files.zip)
